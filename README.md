@@ -17,6 +17,7 @@ This is the public home for JAZ's hands-on material. Install the package with
 | Notebook | What it covers | Time |
 | :------- | :------------- | :--- |
 | [Overview of JAZ](https://colab.research.google.com/github/jaz-lang/cookbook/blob/main/notebooks/00-overview.ipynb) | A tour of JAZ in one data-cleaning script: inputs, typed outputs, tools, subagents and scope, hooks, and configuration | ~10 min |
+| [Inputs: prompts, tools, and data](https://colab.research.google.com/github/jaz-lang/cookbook/blob/main/notebooks/01-inputs.ipynb) | One kind of argument: prompts, tools, data and your own objects all go in the same way | ~10 min |
 
 More tutorials are on the way.
 
